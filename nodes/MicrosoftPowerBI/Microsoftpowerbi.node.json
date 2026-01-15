@@ -1,0 +1,20 @@
+{
+  "node": "n8n-nodes-microsoftpowerbi.Microsoftpowerbi",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Microsoft Power BI"
+  ],
+  "resources": {
+    "credentialDocumentation": [
+      {
+        "url": "https://learn.microsoft.com/en-us/rest/api/power-bi/"
+      }
+    ],
+    "primaryDocumentation": [
+      {
+        "url": "https://learn.microsoft.com/en-us/rest/api/power-bi/"
+      }
+    ]
+  }
+}
